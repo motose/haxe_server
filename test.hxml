@@ -1,0 +1,4 @@
+-cp .
+-lib hxnodejs
+-main DbTest
+-js test.js
